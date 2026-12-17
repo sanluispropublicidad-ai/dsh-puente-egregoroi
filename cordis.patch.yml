@@ -1,0 +1,8 @@
+- insert:
+    - id: puente-egregoroi
+      name: '@ooaz/dsh-puente-egregoroi'
+      config:
+        puerto: 3444
+        tokenEnv: PUENTE_EGREGOROI_TOKEN
+        escritura: false
+        espaciosPermitidos: []
