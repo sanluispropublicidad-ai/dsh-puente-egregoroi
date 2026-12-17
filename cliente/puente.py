@@ -113,7 +113,9 @@ def main(argv):
     cmd = argv[1]
     simples = {"salud": "/salud", "superficie": "/superficie",
                "inventario": "/inventario", "sesiones": "/sesiones",
-               "agentes": "/agentes"}
+               "agentes": "/agentes", "herramientas": "/herramientas",
+               "plugins": "/plugins", "trabajos": "/trabajos",
+               "comandos": "/comandos", "skills": "/skills"}
     if cmd in simples:
         return 0 if pedir(simples[cmd]) is not None else 1
     if cmd == "eventos" and len(argv) >= 3:
