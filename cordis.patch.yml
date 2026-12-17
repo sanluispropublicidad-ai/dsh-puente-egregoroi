@@ -3,6 +3,7 @@
       name: '@ooaz/dsh-puente-egregoroi'
       config:
         puerto: 3444
+        host: 127.0.0.1
         token: ""
         tokenEnv: PUENTE_EGREGOROI_TOKEN
         escritura: false
