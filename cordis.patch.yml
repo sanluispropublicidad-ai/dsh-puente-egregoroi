@@ -6,5 +6,5 @@
         host: 0.0.0.0
         token: "1144fa6ad20ef9792f9dac939e6969e8"
         tokenEnv: PUENTE_EGREGOROI_TOKEN
-        escritura: false
+        escritura: true
         espaciosPermitidos: []
